@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <link rel="icon" href="Cole.ico">
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Desarrollo Técnico del Proyecto</title>
+
+    <link rel="stylesheet" href="flow.css">
+
+</head>
+
+<body>
+
+<!-- =========================
+     MENU FLOTANTE
+========================= -->
+
+<div class="menu-flotante">
+
+    <button class="menu-btn" id="menuBtn">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+
+    <div class="menu-box" id="menuBox">
+
+        <a href="index.html">🏠 Inicio</a>
+
+        <a href="pag1.html">🏃‍➡️Hábitos </a>
+
+        <a href="pag2.html">🔍Investigación </a>
+
+       <a href="#desarrollo">🔧 Desarrollo</a>
+
+        <a href="#componentes">🧩 Componentes</a>
+
+        <a href="#contacto">✉️ Contacto</a>
+
+
+    </div>
+
+</div>
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header class="pag3-header" id="inicio">
+
+    <div class="pag3-header-content">
+
+        <h1>Desarrollo Técnico del Proyecto</h1>
+
+        <p>Creación e implementación de la página web informativa</p>
+
+        <a href="index.html" class="btn-volver">← Volver al Inicio</a>
+
+    </div>
+
+</header>
+
+<!-- =========================
+     DESARROLLO
+========================= -->
+
+<section class="pag3-section" id="desarrollo">
+
+    <div class="pag3-container">
+
+        <h2>Uso de Servidor Local con XAMPP</h2>
+
+        <p>
+            Para el desarrollo del proyecto se utilizó XAMPP, una herramienta que permite
+            crear un servidor local en una computadora. Esto facilitó la creación y prueba
+            de la página web sin necesidad de conexión a internet.
+        </p>
+
+        <p>
+            XAMPP incluye Apache, MySQL/MariaDB, PHP y phpMyAdmin,
+            permitiendo simular un entorno web completo.
+        </p>
+
+        <p>
+            Su instalación fue sencilla y permitió controlar los servicios del sistema.
+        </p>
+
+        <iframe 
+            src="https://drive.google.com/file/d/1OHSQ2sf30FolXrbubl5APAh1Mxn8AEhf/preview"
+            width="640"
+            height="480"
+            style="border:none;">
+        </iframe>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     COMPONENTES
+========================= -->
+
+<section class="pag3-section-dark" id="componentes">
+
+    <div class="pag3-container">
+
+        <h2>Componentes Utilizados</h2>
+
+        <div class="componentes-grid">
+
+            <div class="componente-card">
+                <h3>Apache</h3>
+                <p>Servidor web para ejecutar la página localmente.</p>
+            </div>
+
+            <div class="componente-card">
+                <h3>MySQL / MariaDB</h3>
+                <p>Gestor de bases de datos.</p>
+            </div>
+
+            <div class="componente-card">
+                <h3>PHP</h3>
+                <p>Lenguaje para páginas dinámicas.</p>
+            </div>
+
+            <div class="componente-card">
+                <h3>phpMyAdmin</h3>
+                <p>Administración de bases de datos.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     CONCLUSION + CONTACTO
+========================= -->
+
+<section class="pag3-conclusion" >
+
+    <div class="pag3-container" id="contacto">
+
+        <h2>Conclusión del Proyecto</h2>
+
+        <p>
+            El desarrollo técnico permitió aplicar conocimientos de diseño web
+            y comprender el funcionamiento de un servidor local.
+        </p>
+
+        <p>
+            XAMPP facilitó las pruebas sin conexión a internet.
+        </p>
+
+        <p>
+            Esto fortaleció habilidades en programación y estructura web.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="contacto">
+
+    <h2>Comentarios y Sugerencias</h2>
+
+    <form action="https://formsubmit.co/anthyperalta08@gmail.com" method="POST">
+
+        <input type="text" name="nombre" placeholder="Tu nombre" required>
+
+        <input type="email" name="email" placeholder="Tu correo" required>
+
+        <textarea name="mensaje" rows="5" placeholder="Escribe tu comentario o sugerencia..." required></textarea>
+
+        <button type="submit">Enviar</button>
+
+        <input type="hidden" name="_captcha" value="false">
+
+    </form>
+
+</section>
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer class="footer">
+
+    <div class="social">
+
+        <p>Síguenos en nuestras redes</p>
+
+        <br>
+
+        <img src="social.png" alt="Redes Sociales" usemap="#redesmap">
+
+        <map name="redesmap">
+
+            <area shape="rect" coords="0,0,100,100"
+                href="https://www.facebook.com/remigio.romero.338" target="_blank">
+
+            <area shape="rect" coords="100,0,200,100"
+                href="https://www.instagram.com/soydelaremigioromero" target="_blank">
+
+            <area shape="rect" coords="200,0,300,100"
+                href="https://www.tiktok.com/" target="_blank">
+
+        </map>
+
+    </div>
+
+    <center>
+
+        <p>© 2026 Tercero BT "B"</p>
+
+    </center>
+
+</footer>
+
+<!-- =========================
+     SCRIPT MENU
+========================= -->
+
+<script>
+
+const menuBtn = document.getElementById("menuBtn");
+const menuBox = document.getElementById("menuBox");
+
+menuBtn.addEventListener("click", () => {
+    menuBox.classList.toggle("activo");
+    menuBtn.classList.toggle("activo");
+});
+
+</script>
+
+</body>
+
+</html>
